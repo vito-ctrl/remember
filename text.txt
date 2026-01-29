@@ -1,0 +1,13 @@
+Jour 4 : PHP POO - Classes & Objets
+1. Quelle est la différence entre une classe et un objet ?
+class = is a template that diffind proprties and methods 
+        for an object
+object = is an individual instance of a class
+
+2. À quoi sert le mot-clé $this ?
+$this = reprisent an acurent instence of a class and it
+        let u access an class attributs and methods 
+
+3. Quel est le rôle du constructeur (__construct) ?
+constructeur is a special method that run automateclly
+and it's used to initailaze the object proprties
