@@ -11,3 +11,17 @@ $this = reprisent an acurent instence of a class and it
 3. Quel est le rôle du constructeur (__construct) ?
 constructeur is a special method that run automateclly
 and it's used to initailaze the object proprties
+
+Jour 5 : PHP POO - Encapsulation
+1. Qu’est-ce que l’encapsulation ? Quel est son but ?
+Encapsulation is the principle of hiding an object’s internal attributes and controlling access to them using methods (like getters and setters).
+Its goal is to protect data, avoid invalid states, and make code easier to maintain.
+
+2. Quelle est la différence entre public, private et protected ? 
+puplic = u can access it from anywer
+protected = u can access it only from the parent class or shild classes 
+privet = u can only access it from the the parrent shild
+
+3. À quoi servent les getters et setters ? Est-ce toujours nécessaire d'en avoir pour chaque attribut ?
+
+getters and setters used to get privet attribut and set them, no it's not always necessaire 
